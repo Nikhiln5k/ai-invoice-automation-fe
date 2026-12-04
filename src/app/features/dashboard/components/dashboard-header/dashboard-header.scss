@@ -1,0 +1,8 @@
+@reference '../../../../../styles.css';
+
+/* Title block left, actions right (stacked on mobile). */
+@layer components {
+  :host {
+    @apply flex flex-col justify-between gap-4 md:flex-row md:items-end;
+  }
+}

@@ -10,11 +10,17 @@
   --text-micro: 0.625rem;
   --text-micro--line-height: 1rem;
 
+  --text-base: 0.875rem;
+
   /* Colours: bg-primary, text-primary, hover:bg-primary-hover, text-secondary …
      Neutrals (zinc), green and amber come from Tailwind's default palette. */
-  --color-primary: #2563eb;
+  --color-primary: #09090B;
   --color-primary-hover: #1d4ed8;
   --color-secondary: #f59e0b;
+
+  --color-success: #16a34a;
+  --color-warning: #f59e0b;
+  --color-danger: #dc2626;
 }
 
 * {
@@ -36,6 +42,15 @@
   direction: ltr;
   font-feature-settings: 'liga';
   user-select: none;
+}
+
+@utility button-primary {
+  background-color: var(--color-primary);
+  color: white;
+  border-radius: 0.275rem;
+  padding: 0.5rem 0.8rem;
+  font-size: var(--text-base);
+  @apply font-semibold;
 }
 
 /* Thin scrollbars everywhere.

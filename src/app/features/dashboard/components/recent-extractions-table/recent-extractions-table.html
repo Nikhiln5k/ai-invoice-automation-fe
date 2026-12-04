@@ -1,0 +1,34 @@
+<div class="flex items-center justify-between border-b border-zinc-200 p-4">
+  <h2 class="font-medium text-zinc-900">Recent Extractions</h2>
+  <button type="button" (click)="viewAll.emit()">View All</button>
+</div>
+<div class="overflow-x-auto p-4">
+  <table class="w-full text-left text-sm whitespace-nowrap border-separate border-spacing-y-4">
+    <thead>
+      <tr>
+        <th scope="col">Date</th>
+        <th scope="col">Vendor</th>
+        <th scope="col">Category</th>
+        <th scope="col" class="text-right">Amount</th>
+        <th scope="col" class="text-center">Status</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (row of rows(); track row.id) {
+        <tr>
+          <td class="uppercase font-semibold text-micro text-zinc-500">
+            {{ row.date | date: 'MMM d, y' }}
+          </td>
+          <td>{{ row.vendor }}</td>
+          <td>{{ row.category }}</td>
+          <td class="text-right">{{ row.amount | currency: row.currency }}</td>
+          <td class="text-center"><app-status-badge [status]="row.status" /></td>
+        </tr>
+      } @empty {
+        <tr>
+          <td colspan="5">No extractions yet.</td>
+        </tr>
+      }
+    </tbody>
+  </table>
+</div>

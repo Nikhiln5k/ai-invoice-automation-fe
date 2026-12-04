@@ -1,0 +1,24 @@
+@reference '../../../../styles.css';
+
+@layer components {
+  :host {
+    @apply inline-flex items-center gap-1.5 font-mono text-micro uppercase tracking-wider;
+  }
+
+  .badge {
+    @apply px-2 py-1 border rounded-md;
+  }
+
+  /* One modifier per ExtractionStatus. `processing` has no colour yet. */
+  .badge--review {
+    @apply bg-warning/20 border-warning/40;
+  }
+
+  .badge--saved {
+    @apply bg-success/20 border-success/40;
+  }
+
+  .badge--failed {
+    @apply bg-danger/20 border-danger/40;
+  }
+}

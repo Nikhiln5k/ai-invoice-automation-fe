@@ -1,0 +1,9 @@
+@reference '../../../../styles.css';
+
+/* Base Material Symbols glyph (see the `icon` utility in styles.css).
+   Kept in the components layer so a consumer's utility classes (e.g. text-xl) still resize it. */
+@layer components {
+  :host {
+    @apply icon inline-block;
+  }
+}

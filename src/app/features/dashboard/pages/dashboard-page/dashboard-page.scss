@@ -1,0 +1,8 @@
+@reference '../../../../../styles.css';
+
+/* Page padding grows with the viewport. */
+@layer components {
+  :host {
+    @apply block p-4 md:p-10 lg:p-12;
+  }
+}

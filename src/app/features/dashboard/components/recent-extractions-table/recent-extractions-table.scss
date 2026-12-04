@@ -1,0 +1,12 @@
+@reference '../../../../../styles.css';
+
+@layer components {
+  :host {
+    @apply flex min-h-[400px] flex-1 flex-col bg-white border border-zinc-200 rounded;
+  }
+
+  /* Column headings share one style; alignment is set per column in the template. */
+  th {
+    @apply text-zinc-500 uppercase tracking-wider text-micro;
+  }
+}

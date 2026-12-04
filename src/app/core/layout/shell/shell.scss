@@ -1,0 +1,8 @@
+@reference '../../../../styles.css';
+
+/* Desktop: [68px rail | content]. Mobile: [content / 60px bottom bar]. */
+@layer components {
+  :host {
+    @apply grid h-dvh w-screen overflow-hidden grid-rows-[1fr_60px] md:grid-rows-1 md:grid-cols-[68px_1fr];
+  }
+}

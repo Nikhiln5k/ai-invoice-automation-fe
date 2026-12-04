@@ -1,0 +1,14 @@
+<div class="mb-8 flex items-start justify-between">
+  <span class="icon-tile" [class.icon-tile--primary]="metric().tone === 'primary'">
+    <app-icon [name]="metric().icon" class="text-xl" />
+  </span>
+
+  @if (metric().trend; as trend) {
+    <span class="font-mono text-micro uppercase tracking-wider">{{ trend.label }}</span>
+  }
+</div>
+
+<p class="text-sm text-zinc-500">{{ metric().label }}</p>
+<p class="font-mono text-3xl font-medium tracking-tight">
+  {{ metric().value }}<span>{{ metric().valueSuffix }}</span>
+</p>
