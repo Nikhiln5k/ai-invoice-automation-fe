@@ -1,0 +1,16 @@
+@reference '../../../../../styles.css';
+
+@layer components {
+  :host {
+    @apply flex flex-col justify-between bg-white p-6 border border-zinc-200 rounded-lg;
+  }
+
+  /* Square icon tile. `--primary` is applied when metric.tone === 'primary'. */
+  .icon-tile {
+    @apply flex size-10 items-center justify-center rounded border bg-zinc-50 border-zinc-100 text-zinc-900;
+  }
+
+  .icon-tile--primary {
+    @apply bg-primary/10 border-primary/20 text-primary;
+  }
+}

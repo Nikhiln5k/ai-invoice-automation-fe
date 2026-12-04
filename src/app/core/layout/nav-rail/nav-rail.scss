@@ -1,0 +1,10 @@
+@reference '../../../../styles.css';
+
+/* Vertical rail on desktop, bottom bar on mobile. */
+@layer components {
+  :host {
+    @apply flex md:flex-col items-center justify-around md:justify-start
+      bg-white border-t md:border-t-0 md:border-r border-zinc-200
+      px-4 md:px-0 md:py-6 z-50;
+  }
+}

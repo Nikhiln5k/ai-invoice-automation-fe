@@ -1,0 +1,12 @@
+<div class="mx-auto flex w-full max-w-7xl flex-col gap-8">
+  <app-dashboard-header />
+
+  <section aria-label="Key metrics" class="grid grid-cols-1 gap-4 md:grid-cols-3 md:gap-6">
+    @for (metric of store.metrics(); track metric.id) {
+      <app-metric-card [metric]="metric" />
+    }
+    <app-top-category-card [category]="store.topCategory()" />
+  </section>
+
+  <app-recent-extractions-table [rows]="store.recentExtractions()" />
+</div>

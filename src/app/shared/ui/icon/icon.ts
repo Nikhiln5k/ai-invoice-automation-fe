@@ -10,11 +10,11 @@ import { Component, input } from '@angular/core';
 @Component({
   selector: 'app-icon',
   host: {
-    class: 'icon inline-block',
     'aria-hidden': 'true',
     '[style.font-variation-settings]': `filled() ? "'FILL' 1" : null`,
   },
-  template: `{{ name() }}`,
+  templateUrl: './icon.html',
+  styleUrl: './icon.scss',
 })
 export class Icon {
   readonly name = input.required<string>();
